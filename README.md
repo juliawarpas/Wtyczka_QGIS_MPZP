@@ -1,0 +1,1 @@
+# Wtyczka_QGIS_MPZP
